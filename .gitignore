@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Secrets
+*.env
+
+# Virtual env
+venv/
